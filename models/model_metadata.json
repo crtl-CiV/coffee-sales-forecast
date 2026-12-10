@@ -1,0 +1,195 @@
+{
+  "model_name": "Linear Regression",
+  "algorithm": "LinearRegression",
+  "target": "cups_sold",
+  "features": [
+    "branch",
+    "is_weekend",
+    "is_holiday",
+    "dinagyang_period",
+    "school_in_session",
+    "promo_running",
+    "nearby_event",
+    "rainfall_mm",
+    "avg_temp_c",
+    "month_sin",
+    "month_cos",
+    "dow",
+    "days_since_start",
+    "lag_1",
+    "lag_7",
+    "roll_mean_7",
+    "roll_mean_30"
+  ],
+  "categorical_features": [
+    "branch"
+  ],
+  "numeric_features": [
+    "is_weekend",
+    "is_holiday",
+    "dinagyang_period",
+    "school_in_session",
+    "promo_running",
+    "nearby_event",
+    "rainfall_mm",
+    "avg_temp_c",
+    "month_sin",
+    "month_cos",
+    "dow",
+    "days_since_start",
+    "lag_1",
+    "lag_7",
+    "roll_mean_7",
+    "roll_mean_30"
+  ],
+  "branches": [
+    "City Proper",
+    "Jaro",
+    "Mandurriao",
+    "Molo"
+  ],
+  "trained_on": "2023-01-31 to 2024-12-31",
+  "tested_on": "2025-01-01 to 2025-12-31",
+  "validation_metrics": {
+    "MAE": 18.175,
+    "RMSE": 24.278,
+    "R2": 0.851,
+    "MAPE (%)": 6.844
+  },
+  "test_metrics": {
+    "MAE": 19.427,
+    "RMSE": 25.213,
+    "R2": 0.864,
+    "MAPE (%)": 6.792
+  },
+  "compared_models": [
+    {
+      "Model": "Naive (last week)",
+      "MAE": 34.825,
+      "RMSE": 46.186,
+      "R2": 0.461,
+      "MAPE (%)": 13.095
+    },
+    {
+      "Model": "Linear Regression",
+      "MAE": 18.175,
+      "RMSE": 24.278,
+      "R2": 0.851,
+      "MAPE (%)": 6.844
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 23.739,
+      "RMSE": 31.345,
+      "R2": 0.752,
+      "MAPE (%)": 8.697
+    },
+    {
+      "Model": "XGBoost",
+      "MAE": 21.253,
+      "RMSE": 27.874,
+      "R2": 0.804,
+      "MAPE (%)": 7.671
+    },
+    {
+      "Model": "Ridge Regression (tuned)",
+      "MAE": 18.374,
+      "RMSE": 24.272,
+      "R2": 0.851,
+      "MAPE (%)": 6.916
+    },
+    {
+      "Model": "Random Forest (tuned)",
+      "MAE": 23.537,
+      "RMSE": 31.178,
+      "R2": 0.754,
+      "MAPE (%)": 8.592
+    },
+    {
+      "Model": "XGBoost (tuned)",
+      "MAE": 20.181,
+      "RMSE": 26.421,
+      "R2": 0.824,
+      "MAPE (%)": 7.305
+    }
+  ],
+  "top_features": {
+    "days_since_start": 28.22,
+    "is_weekend": 16.89,
+    "branch_Molo": 16.62,
+    "branch_Mandurriao": 15.69,
+    "avg_temp_c": 11.06,
+    "school_in_session": 10.51,
+    "promo_running": 10.07,
+    "rainfall_mm": 6.03,
+    "nearby_event": 5.37,
+    "dinagyang_period": 5.32
+  },
+  "feature_names_transformed": [
+    "branch_City Proper",
+    "branch_Jaro",
+    "branch_Mandurriao",
+    "branch_Molo",
+    "is_weekend",
+    "is_holiday",
+    "dinagyang_period",
+    "school_in_session",
+    "promo_running",
+    "nearby_event",
+    "rainfall_mm",
+    "avg_temp_c",
+    "month_sin",
+    "month_cos",
+    "dow",
+    "days_since_start",
+    "lag_1",
+    "lag_7",
+    "roll_mean_7",
+    "roll_mean_30"
+  ],
+  "background_mean": [
+    0.25,
+    0.25,
+    0.25,
+    0.25,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.0,
+    -0.0
+  ],
+  "input_ranges": {
+    "rainfall_mm": [
+      0.0,
+      86.9
+    ],
+    "avg_temp_c": [
+      23.1,
+      33.0
+    ],
+    "cups_sold": [
+      98,
+      589
+    ]
+  },
+  "dataset": "S4 Iloilo Coffee Shop Daily Sales (synthetic, CS 105 instructor-provided)",
+  "saved_on": "2026-12-03",
+  "library_versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "joblib": "1.6.0"
+  }
+}
